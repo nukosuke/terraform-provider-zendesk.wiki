@@ -29,4 +29,4 @@ The following arguments are supported in the Zendesk `provider` block:
 
 - `account` - (Required) Account name of your Zendesk instance.
 - `email` - (Required) Email address of agent user who have permission to access the API.
-- `token` - (Required) Email address of agent user who have permission to access the API.
+- `token` - (Required) [API token](https://developer.zendesk.com/rest_api/docs/support/introduction#api-token) for your Zendesk instance.
