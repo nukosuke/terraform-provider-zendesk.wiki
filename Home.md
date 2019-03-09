@@ -1,1 +1,32 @@
-Welcome to the terraform-provider-zendesk wiki!
+# Zendesk Provider
+
+## Example Usage
+
+```tf
+# Configure the Zendesk Provider
+variable "ZENDESK_ACCOUNT" { type = "string" }
+variable "ZENDESK_EMAIL"   { type = "string" }
+variable "ZENDESK_TOKEN"   { type = "string" }
+
+provider "zendesk" {
+  account = "${var.ZENDESK_ACCOUNT}"
+  email   = "${var.ZENDESK_EMAIL}"
+  token   = "${var.ZENDESK_TOKEN}"
+}
+
+# Create a ticket field
+resource "zendesk_ticket_field" "checkbox-field" {
+  title = "Checkbox Field"
+  type = "checkbox"
+}
+```
+
+## Authentication
+TODO
+
+## Argument Reference
+The following arguments are supported in the Zendesk `provider` block:
+
+- `account` - (Required) Account name of your Zendesk instance.
+- `email` - (Required) Email address of agent user who have permission to access the API.
+- `token` - (Required) Email address of agent user who have permission to access the API.
