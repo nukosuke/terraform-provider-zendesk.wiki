@@ -15,7 +15,7 @@ The following arguments are supported:
 - `type` - (Required) Type of the ticket field. Available types are `checkbox`, `date`, `decimal`, `integer`, `regexp`, `tagger`, `text` and `textarea`.
 - `title` - (Required) Title of the ticket field.
 - `description` - (Optional) Description of the ticket field. Default value is empty string(`""`).
-- `position` - (Optional) Position of the ticket field. Positions `0` to `7` are reserved for system fields. So, the number must be at least `8`. Computed value is used if this field is empty.
+- `position` - (Optional) Position of the ticket field. Positions `0` to `7` are reserved for system fields. So, the number must start at `8`. Computed value is used if this field is empty.
 - `active` - (Optional) Whether the ticket field is active. Default value is `true`.
 - `required` - (Optional) Whether the ticket field is mandatory.
 - `collapsed_for_agents` - (Optional) If this field should be shown to agents by default or be hidden alongside infrequently used fields. Classic interface only.
