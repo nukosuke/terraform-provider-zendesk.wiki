@@ -18,7 +18,6 @@ resource "zendesk_ticket_form" "form-1" {
 The following arguments are supported:
 
 - `name` - (Required) Name of the ticket form.
-- `raw_name` - (Optional) Raw name of the ticket form. `name` is used if this field is empty.
 - `display_name` - (Optional) Display name of the ticket form. `name` is used if this field is empty.
 - `position` - (Optional) Position of the ticket form. Computed count is used if this field is empty.
 - `active` - (Optional) Whether the ticket form is active. Default value is `true`.
