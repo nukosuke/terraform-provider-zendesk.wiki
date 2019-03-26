@@ -1,5 +1,3 @@
-## Data Source: zendesk_ticket_field
-
 The zendesk ticket field data source allows read only access for any ticket field.
 Its primary use case is intended to allow for clients to specify system fields in
 their terraform configuration.
