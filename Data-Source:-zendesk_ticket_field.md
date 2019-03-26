@@ -27,8 +27,8 @@ resource "zendesk_ticket_form" "example_form" {
 ```
 
 ## Argument Reference
-- `id` -  the id of the ticket field in zendesk. you can find these listed in the
-admin console. See: "[Managing Ticket Fields](https://support.zendesk.com/hc/en-us/articles/115007688207-Managing-ticket-fields)."
+- `id` -  The id of the ticket field in zendesk. You can find the ids to all ticket fields listed in the
+[admin console](https://support.zendesk.com/hc/en-us/articles/115007688207-Managing-ticket-fields).
 
 ## Attributes Reference
 TODO
