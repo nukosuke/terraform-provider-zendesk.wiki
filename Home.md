@@ -22,7 +22,11 @@ resource "zendesk_ticket_field" "checkbox-field" {
 ```
 
 ## Authentication
-TODO
+These credentials must be given to Zendesk provider.
+
+- Account name
+- Email address
+- API token
 
 ## Argument Reference
 The following arguments are supported in the Zendesk `provider` block:
