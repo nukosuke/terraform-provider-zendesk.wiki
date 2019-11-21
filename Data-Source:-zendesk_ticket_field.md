@@ -5,13 +5,14 @@ their terraform configuration.
 ## Example Usage
 The following is an example of a form that specifies the system fields `assignee` and `group`
 as ticket fields.
+
 ```hcl
 data "zendesk_ticket_field" "assignee" {
-  title = "Assignee"
+  type = "assignee"
 }
 
 data "zendesk_ticket_field" "group" {
-  title = "Group"
+  type = "group"
 }
 
 resource "zendesk_ticket_form" "example_form" {
@@ -25,7 +26,7 @@ resource "zendesk_ticket_form" "example_form" {
 ```
 
 ## Argument Reference
-- `title` -  The title of the ticket field in zendesk. You can find the titles of all ticket fields listed in the
+- `type` -  The type of the system field in zendesk. You can find the types of all ticket fields listed in the
 [admin console](https://support.zendesk.com/hc/en-us/articles/115007688207-Managing-ticket-fields).
 
 ## Attributes Reference
