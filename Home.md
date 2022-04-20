@@ -4,6 +4,7 @@
 
 # Development
 - [Terraform Registry Document](https://www.terraform.io/registry/providers/publishing)
+- [HashiCorp Tutorial](https://learn.hashicorp.com/collections/terraform/providers)
 - [hashicorp/terraform-provider-scaffolding](https://github.com/hashicorp/terraform-provider-scaffolding)
 
 ### Generate `docs/`
