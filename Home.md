@@ -1,3 +1,5 @@
+**This is old wiki. Document will be moved to [Terraform registry](https://registry.terraform.io) soon.**
+
 # Zendesk Provider
 
 ## Example Usage
