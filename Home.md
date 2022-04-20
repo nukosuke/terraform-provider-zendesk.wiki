@@ -1,4 +1,6 @@
-**This is old wiki. Document will be moved to [Terraform registry](https://registry.terraform.io) soon.**
+**This is old wiki. latest version is available on [Terraform registry](https://registry.terraform.io/providers/nukosuke/zendesk/latest/docs).**
+
+----------
 
 # Zendesk Provider
 
