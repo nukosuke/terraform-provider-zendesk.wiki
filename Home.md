@@ -13,7 +13,4 @@
 go generate ./...
 ```
 
-This command executes [`tfplugindocs`](https://github.com/hashicorp/terraform-plugin-docs) and renders markdown files from schema  `Description` and resources in `examples/`. 
-
-### GPG key for Terraform Registry
-- `4C66560CA65E79CE` (last 16 chars of key id) will be expired at 2023/04/19
+This command executes [`tfplugindocs`](https://github.com/hashicorp/terraform-plugin-docs) and renders markdown files from schema  `Description` and resources in `examples/`.
